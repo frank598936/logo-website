@@ -1,0 +1,407 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: DM Sans;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+}
+
+a {
+  text-decoration: none;
+  color: #6b7280;
+}
+
+ul li {
+  list-style: none;
+}
+
+p {
+  font-size: 0.8rem;
+  color: #6b7280;
+}
+
+.container {
+  max-width: 1440px;
+  margin: auto;
+  padding-inline: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.btn-b {
+  font-size: 0.7rem;
+  color: white;
+  background-color: #2563eb;
+  padding-block: 0.7rem;
+  padding-inline: 1.5rem;
+  border-radius: 0.8rem;
+}
+
+.btn-n {
+  font-size: 0.7rem;
+  border: black solid 1px;
+  padding-block: 0.7rem;
+  padding-inline: 1rem;
+  border-radius: 0.8rem;
+}
+
+/* header section */
+.header {
+  margin-bottom: 4rem;
+  border: #6b7280 solid 1px;
+  width: 100%;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.header .container nav {
+  display: none;
+}
+
+.header .container .nav-btn {
+  display: none;
+  gap: 1rem;
+}
+
+/* hero section */
+.hero .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 5rem;
+  text-align: center;
+}
+
+/* af-hero section */
+.af-hero .container .img {
+  width: 100%;
+  height: 250px;
+}
+
+/* brand section */
+.brand .container {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  gap: 1rem;
+  margin-bottom: 5rem;
+}
+
+.brand .container p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.brand .brand-name {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand .brand-name img {
+  width: 4.5rem;
+}
+
+.brand .brand-name .brand-b {
+  display: none;
+}
+
+/* analytics section */
+.analytics .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2.5rem;
+}
+
+.analytics .container h4 {
+  color: #2563eb;
+  font-size: 0.7rem;
+  margin-bottom: 0.5rem;
+}
+
+.analytics .container h2 {
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+.analytics .content h3 {
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+
+.analytics .container p {
+  font-size: 0.7rem;
+  display: flex;
+  text-align: center;
+}
+
+.analytics .content i {
+  margin-bottom: 1rem;
+}
+
+.analytics .container .content {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+/* trial section */
+.trial .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+/* make section */
+.make .container .content {
+  display: grid;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.make .content h3 {
+  width: 9rem;
+  font-size: 0.9rem;
+  display: flex;
+  justify-self: center;
+  margin-bottom: 1rem;
+}
+
+.make .content img {
+  width: 20rem;
+}
+
+/* grow section */
+
+.grow .container .content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.grow .content img {
+  width: 400px;
+  height: 300px;
+}
+
+.grow .content h2 {
+  margin-bottom: 1rem;
+}
+
+.grow .content p {
+  font-size: 0.9rem;
+  margin-bottom: 2rem;
+}
+
+/* question section */
+.question .container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 5rem;
+}
+
+.question .container .quest {
+  background-color: #f8f8f8;
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.question .container h2 {
+  font-size: 2rem;
+  display: flex;
+  text-align: center;
+  line-height: 1;
+  margin-bottom: 1rem;
+}
+
+.question .container .p {
+  margin-bottom: 1rem;
+}
+
+.question .quest p {
+  color: #030712;
+}
+
+/* footer section */
+
+.footer .container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+}
+
+.footer .container .foots {
+  display: none;
+}
+
+.footer .foot h3 {
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.footer .foot .fot {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+/* MEDIA QUERY */
+@media (min-width: 500px) {
+  .container {
+    width: 900px;
+    margin-inline: auto;
+  }
+
+  /* header section */
+
+
+  .header .container .nav-btn {
+    display: flex;
+  }
+
+  /* hero section */
+  .hero .container .content p {
+    width: 23rem;
+    display: flex;
+    justify-self: center;
+    text-align: center;
+  }
+
+  /* af-hero section */
+  .af-hero .container .img {
+    height: 500px;
+    margin-bottom: 5rem;
+  }
+
+  /* brand section */
+
+  .brand .brand-name .brand-b {
+    display: flex;
+  }
+
+  /* analytics section */
+  .analytics .container .content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-bottom: 5rem;
+  }
+
+  /* make section */
+
+
+  .make .content .con {
+    position: relative;
+  }
+
+  .make .content h3 {
+    width: 100%;
+  }
+
+  .make .con div {
+    position: absolute;
+    bottom: 0;
+  }
+
+  .make .con {
+    margin-bottom: 5rem;
+  }
+
+  .make .content img {
+    margin-bottom: 3rem;
+  }
+
+  /* grow section */
+  .grow .content p {
+    width: 350px;
+  }
+
+  .grow .content img {
+    width: 100%;
+    height: 500px;
+    margin-bottom: 5rem;
+  }
+
+  /* question section */
+  .question .container .quest {
+    width: 400px;
+  }
+
+  /* footer section */
+  .footer .container {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .footer .container .foots {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .footer .foots .fot {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+/* 768PX */
+@media (min-width: 768px) {
+
+      .container {
+    width: 1000px;
+  }
+
+    .header .container i {
+    display: none;
+  }
+
+  .header .container nav {
+    display: flex;
+  }
+
+  .header .container ul {
+    display: flex;
+    gap: 2rem;
+  }
+
+    .make .container .content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+  }
+}
